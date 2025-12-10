@@ -1,0 +1,17 @@
+{
+  "name": "sellerbrain-mvp",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@sp-api-sdk/orders-api-v0": "^3.1.10",
+    "@sp-api-sdk/fba-inventory-api-v1": "^3.1.10",
+    "@sp-api-sdk/auth": "^2.2.13"
+  }
+}
